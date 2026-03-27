@@ -1,0 +1,9 @@
+# Example batch input file — one query per line
+# Lines starting with # are ignored
+
+I'm looking for a diamond engagement ring under $3000
+Show me vintage gold earrings for everyday wear
+What's a good anniversary gift for her, budget around $500?
+Recommend a platinum bracelet for a man
+How do I clean my pearl necklace at home?
+I want a custom sapphire pendant, modern style
