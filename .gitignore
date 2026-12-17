@@ -1,0 +1,18 @@
+# secrets
+.env
+
+# python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+
+# output
+results*.json
+logs/
+*.log
+
+# editors / tools
+.idea/
+.vscode/
+.claude/
